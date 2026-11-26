@@ -1,0 +1,4 @@
+const menuButton=document.querySelector('.menu-toggle');const navigation=document.querySelector('.main-nav');
+if(menuButton&&navigation){menuButton.addEventListener('click',()=>{const open=navigation.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');});navigation.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navigation.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));}
+const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
+const form=document.querySelector('#contact form');if(form)form.addEventListener('submit',e=>{e.preventDefault();alert('Thanks for your message! This form needs a backend or email service to send messages.');});
